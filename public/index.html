@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Gallery</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff6b6b;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #2d3436;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --hover-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 2rem;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            color: #636e72;
+            font-size: 1.1rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            padding: 1rem 0;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--hover-shadow);
+        }
+
+        .image-container {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            background-color: #eee;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .card:hover .image-container img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 1.25rem;
+            text-align: center;
+        }
+
+        .filename {
+            font-size: 1rem;
+            color: var(--text-color);
+            font-weight: 400;
+            word-break: break-all;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 1rem;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>รายการรูปภาพเมนูอาหาร</h1>
+            <p class="subtitle">รวมรูปภาพทั้งหมดจากโฟลเดอร์ menu-images</p>
+        </header>
+
+        <div class="gallery">
+            <!-- Items -->
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/QRcode.jpg" alt="QRcode.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">QRcode.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/imagemap.png" alt="imagemap.png" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">imagemap.png</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ขนมจีนน้ำยา.jpg" alt="ขนมจีนน้ำยา.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ขนมจีนน้ำยา.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ขนมจีนแกงเขียวหวาน.jpg" alt="ขนมจีนแกงเขียวหวาน.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ขนมจีนแกงเขียวหวาน.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ขนมปังฮอทดอก.jpg" alt="ขนมปังฮอทดอก.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ขนมปังฮอทดอก.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวคอหมูย่างน้ำจิ้มแจ๋ว.jpg" alt="ข้าวคอหมูย่างน้ำจิ้มแจ๋ว.jpg"
+                        loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวคอหมูย่างน้ำจิ้มแจ๋ว.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวคั่วกลิ้งหมู.jpg" alt="ข้าวคั่วกลิ้งหมู.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวคั่วกลิ้งหมู.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวฉูฉี่ปลาทู.jpg" alt="ข้าวฉูฉี่ปลาทู.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวฉูฉี่ปลาทู.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวฉูฉี่ปลานิล.jpg" alt="ข้าวฉูฉี่ปลานิล.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวฉูฉี่ปลานิล.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวน้ำพริกปลาทูปลานิน.jpg" alt="ข้าวน้ำพริกปลาทูปลานิน.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวน้ำพริกปลาทูปลานิน.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวปลานิลทอด.jpg" alt="ข้าวปลานิลทอด.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวปลานิลทอด.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวผัดกระเพราไก่.jpg" alt="ข้าวผัดกระเพราไก่.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวผัดกระเพราไก่.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวผัดกะปิ.jpg" alt="ข้าวผัดกะปิ.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวผัดกะปิ.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวผัดกุ้ง.jpg" alt="ข้าวผัดกุ้ง.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวผัดกุ้ง.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวผัดพริกแกง.jpg" alt="ข้าวผัดพริกแกง.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวผัดพริกแกง.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวมันไก่.jpg" alt="ข้าวมันไก่.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวมันไก่.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวรวมผัดVIP.jpg" alt="ข้าวรวมผัดVIP.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวรวมผัดVIP.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวหมกไก่.jpg" alt="ข้าวหมกไก่.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวหมกไก่.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวหมกไก่ทอด.jpg" alt="ข้าวหมกไก่ทอด.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวหมกไก่ทอด.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวหมูกรอบ.jpg" alt="ข้าวหมูกรอบ.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวหมูกรอบ.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวหมูหวานไข่ต้ม.jpg" alt="ข้าวหมูหวานไข่ต้ม.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวหมูหวานไข่ต้ม.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวแกงกะทิหมูหน่อไม้.jpg" alt="ข้าวแกงกะทิหมูหน่อไม้.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวแกงกะทิหมูหน่อไม้.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวแกงพริกไก่ทอด.jpg" alt="ข้าวแกงพริกไก่ทอด.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวแกงพริกไก่ทอด.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวไก่ต้มน้ำปลา.jpg" alt="ข้าวไก่ต้มน้ำปลา.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวไก่ต้มน้ำปลา.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวไก่ทอด.jpg" alt="ข้าวไก่ทอด.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวไก่ทอด.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวไก่ย่าง.jpg" alt="ข้าวไก่ย่าง.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวไก่ย่าง.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวไก่เทอริยากิ.jpg" alt="ข้าวไก่เทอริยากิ.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวไก่เทอริยากิ.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวไข่ข้น.jpg" alt="ข้าวไข่ข้น.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวไข่ข้น.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ข้าวไข่เจียวชะอมน้ำพริก.jpg" alt="ข้าวไข่เจียวชะอมน้ำพริก.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ข้าวไข่เจียวชะอมน้ำพริก.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ครัวซองทูนา.jpg" alt="ครัวซองทูนา.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ครัวซองทูนา.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ชาเย็น.jpg" alt="ชาเย็น.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ชาเย็น.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/นักเก็ตไก่ทอด.jpg" alt="นักเก็ตไก่ทอด.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">นักเก็ตไก่ทอด.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ผลไม้รวม.jpg" alt="ผลไม้รวม.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ผลไม้รวม.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ผัดซีอิ๋วไส้กรอก.jpg" alt="ผัดซีอิ๋วไส้กรอก.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ผัดซีอิ๋วไส้กรอก.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/ผัดมาม่า.jpg" alt="ผัดมาม่า.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">ผัดมาม่า.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/สปาเก็ตตี้ผัดขี้เมา.jpg" alt="สปาเก็ตตี้ผัดขี้เมา.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">สปาเก็ตตี้ผัดขี้เมา.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/สลัดผัก.jpg" alt="สลัดผัก.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">สลัดผัก.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/สามชั้นทอดน้ำจิเมแจ๋ว.jpg" alt="สามชั้นทอดน้ำจิเมแจ๋ว.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">สามชั้นทอดน้ำจิเมแจ๋ว.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/หมี่ผัดกะทิ.jpg" alt="หมี่ผัดกะทิ.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">หมี่ผัดกะทิ.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/หมี่ผัดหมู.jpg" alt="หมี่ผัดหมู.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">หมี่ผัดหมู.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/หมูผัดกระเทียมพริกไทย.jpg" alt="หมูผัดกระเทียมพริกไทย.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">หมูผัดกระเทียมพริกไทย.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/เต้าฮวยผลไม้.jpg" alt="เต้าฮวยผลไม้.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">เต้าฮวยผลไม้.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/เบอร์เกอร์.jpg" alt="เบอร์เกอร์.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">เบอร์เกอร์.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/แกงเขียวหวาน.jpg" alt="แกงเขียวหวาน.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">แกงเขียวหวาน.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/แกงเหลือง.jpg" alt="แกงเหลือง.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">แกงเหลือง.jpg</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="menu-images/แซนวิชไข่ดาวไส้กรอก.jpg" alt="แซนวิชไข่ดาวไส้กรอก.jpg" loading="lazy">
+                </div>
+                <div class="card-content">
+                    <div class="filename">แซนวิชไข่ดาวไส้กรอก.jpg</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
